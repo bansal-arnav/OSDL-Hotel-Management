@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.hotel.controller.RoomsController"
+      styleClass="view-root" spacing="20">
+    <padding><Insets top="28" right="28" bottom="28" left="28"/></padding>
+
+    <Label text="🛏  Room Management" styleClass="page-title"/>
+
+    <!-- Add Room Form -->
+    <VBox styleClass="form-card" spacing="14">
+        <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+        <Label text="Add New Room" styleClass="section-title"/>
+        <HBox spacing="12" alignment="CENTER_LEFT">
+            <TextField fx:id="tfRoomNumber" promptText="Room Number (e.g. 105)" prefWidth="180"/>
+            <ComboBox fx:id="cbType" prefWidth="140"/>
+            <TextField fx:id="tfPrice" promptText="Price / night (₹)" prefWidth="160"/>
+            <Button text="➕  Add Room" onAction="#handleAddRoom" styleClass="btn-primary"/>
+        </HBox>
+        <Label fx:id="lblMessage" styleClass="msg-label"/>
+    </VBox>
+
+    <!-- Table toolbar -->
+    <HBox spacing="12" alignment="CENTER_LEFT">
+        <ToggleButton fx:id="tgShowAvailable" text="Show Available Only"
+            onAction="#handleToggleFilter" styleClass="btn-outline"/>
+        <Button text="🔄 Refresh" onAction="#handleRefresh" styleClass="btn-outline"/>
+    </HBox>
+
+    <!-- Rooms Table -->
+    <TableView fx:id="roomsTable" VBox.vgrow="ALWAYS" styleClass="data-table">
+        <columns>
+            <TableColumn fx:id="colId"     text="ID"         prefWidth="50"/>
+            <TableColumn fx:id="colNumber" text="Room No."   prefWidth="100"/>
+            <TableColumn fx:id="colType"   text="Type"       prefWidth="100"/>
+            <TableColumn fx:id="colPrice"  text="Price/Night (₹)" prefWidth="150"/>
+            <TableColumn fx:id="colStatus" text="Status"     prefWidth="120"/>
+        </columns>
+        <placeholder><Label text="No rooms found."/></placeholder>
+    </TableView>
+</VBox>

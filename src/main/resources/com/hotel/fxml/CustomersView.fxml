@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.hotel.controller.CustomersController"
+      styleClass="view-root" spacing="20">
+    <padding><Insets top="28" right="28" bottom="28" left="28"/></padding>
+
+    <Label text="👤  Customer Management" styleClass="page-title"/>
+
+    <!-- Register Customer Form -->
+    <VBox styleClass="form-card" spacing="14">
+        <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+        <Label text="Register Customer" styleClass="section-title"/>
+
+        <GridPane hgap="12" vgap="10">
+            <Label text="Full Name *"   GridPane.columnIndex="0" GridPane.rowIndex="0" styleClass="form-label"/>
+            <TextField fx:id="tfName"   GridPane.columnIndex="1" GridPane.rowIndex="0" promptText="Full Name" prefWidth="240"/>
+
+            <Label text="Phone *"       GridPane.columnIndex="2" GridPane.rowIndex="0" styleClass="form-label"/>
+            <TextField fx:id="tfPhone"  GridPane.columnIndex="3" GridPane.rowIndex="0" promptText="Phone Number" prefWidth="200"/>
+
+            <Label text="Email"         GridPane.columnIndex="0" GridPane.rowIndex="1" styleClass="form-label"/>
+            <TextField fx:id="tfEmail"  GridPane.columnIndex="1" GridPane.rowIndex="1" promptText="Email Address" prefWidth="240"/>
+
+            <Label text="ID Proof"      GridPane.columnIndex="2" GridPane.rowIndex="1" styleClass="form-label"/>
+            <TextField fx:id="tfIdProof" GridPane.columnIndex="3" GridPane.rowIndex="1" promptText="Aadhaar / PAN / Passport" prefWidth="200"/>
+
+            <Label text="Address"       GridPane.columnIndex="0" GridPane.rowIndex="2" styleClass="form-label"/>
+            <TextField fx:id="tfAddress" GridPane.columnIndex="1" GridPane.rowIndex="2"
+                       promptText="Address" prefWidth="240"/>
+        </GridPane>
+
+        <HBox spacing="12">
+            <Button text="✅  Register Customer" onAction="#handleRegisterCustomer" styleClass="btn-primary"/>
+        </HBox>
+        <Label fx:id="lblMessage" styleClass="msg-label"/>
+    </VBox>
+
+    <!-- Search + Refresh bar -->
+    <HBox spacing="12" alignment="CENTER_LEFT">
+        <TextField fx:id="tfSearch" promptText="🔍  Search by name or phone..." prefWidth="320"/>
+        <Button text="🔄 Refresh" onAction="#handleRefresh" styleClass="btn-outline"/>
+    </HBox>
+
+    <!-- Customers Table -->
+    <TableView fx:id="customersTable" VBox.vgrow="ALWAYS" styleClass="data-table">
+        <columns>
+            <TableColumn fx:id="colId"      text="ID"       prefWidth="50"/>
+            <TableColumn fx:id="colName"    text="Name"     prefWidth="180"/>
+            <TableColumn fx:id="colPhone"   text="Phone"    prefWidth="130"/>
+            <TableColumn fx:id="colEmail"   text="Email"    prefWidth="200"/>
+            <TableColumn fx:id="colAddress" text="Address"  prefWidth="200"/>
+            <TableColumn fx:id="colIdProof" text="ID Proof" prefWidth="160"/>
+        </columns>
+        <placeholder><Label text="No customers registered yet."/></placeholder>
+    </TableView>
+</VBox>

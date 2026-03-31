@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane fx:id="rootPane"
+    xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="com.hotel.controller.MainController"
+    styleClass="root-pane"
+    prefWidth="1200" prefHeight="750">
+
+    <!-- ═══ LEFT SIDEBAR ═══ -->
+    <left>
+        <VBox styleClass="sidebar" prefWidth="220" spacing="4">
+            <padding><Insets top="24" right="12" bottom="24" left="12"/></padding>
+
+            <Label text="🏨 Manipal Hotel" styleClass="sidebar-brand"/>
+            <Label text="Arnav Bansal" styleClass="sidebar-sub"/>
+
+            <Separator styleClass="sidebar-sep"/>
+
+            <Button text="📊  Dashboard"     onAction="#showDashboard"  styleClass="nav-btn" maxWidth="Infinity"/>
+            <Button text="🛏  Rooms"          onAction="#showRooms"      styleClass="nav-btn" maxWidth="Infinity"/>
+            <Button text="👤  Customers"      onAction="#showCustomers"  styleClass="nav-btn" maxWidth="Infinity"/>
+            <Button text="📋  Bookings"       onAction="#showBookings"   styleClass="nav-btn" maxWidth="Infinity"/>
+            <Button text="🧾  Billing"        onAction="#showBilling"    styleClass="nav-btn" maxWidth="Infinity"/>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+            <Separator styleClass="sidebar-sep"/>
+            <ToggleButton fx:id="darkModeToggle" text="🌙  Dark Mode"
+                onAction="#toggleDarkMode"
+                styleClass="nav-btn,dark-toggle" maxWidth="Infinity"/>
+            <Label text="v1.0.0" styleClass="sidebar-version"/>
+        </VBox>
+    </left>
+
+    <!-- ═══ CONTENT AREA ═══ -->
+    <center>
+        <StackPane fx:id="contentArea" styleClass="content-area"/>
+    </center>
+
+</BorderPane>

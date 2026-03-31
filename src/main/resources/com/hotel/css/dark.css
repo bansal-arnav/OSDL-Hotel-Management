@@ -1,0 +1,156 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   Hotel Management System — Dark Mode Overrides
+   Author: Arnav Bansal
+   Background: #0f172a  |  Surface: #1e293b  |  Accent: #2dd4bf
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+.root, .root-pane, .content-area, .view-root {
+    -fx-background-color: #0f172a;
+}
+
+/* Sidebar stays dark but gets a slightly different shade */
+.sidebar {
+    -fx-background-color: #020617;
+}
+
+.sidebar-brand { -fx-text-fill: #f1f5f9; }
+.sidebar-sub   { -fx-text-fill: #64748b; }
+.sidebar-sep   { -fx-background-color: #1e293b; }
+
+.nav-btn { -fx-text-fill: #94a3b8; }
+.nav-btn:hover { -fx-background-color: #0f172a; -fx-text-fill: #f1f5f9; }
+.nav-btn:pressed, .dark-toggle:selected {
+    -fx-background-color: #2dd4bf;
+    -fx-text-fill: #0f172a;
+}
+
+/* Page titles */
+.page-title    { -fx-text-fill: #f1f5f9; }
+.page-subtitle { -fx-text-fill: #64748b; }
+.section-title { -fx-text-fill: #cbd5e1; }
+
+/* Form card */
+.form-card {
+    -fx-background-color: #1e293b;
+    -fx-border-color: #334155;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 10, 0, 0, 2);
+}
+.form-label { -fx-text-fill: #94a3b8; }
+
+/* Inputs */
+.text-field, .combo-box, .date-picker {
+    -fx-background-color: #0f172a;
+    -fx-border-color: #334155;
+    -fx-text-fill: #f1f5f9;
+}
+
+.text-field:focused, .combo-box:focused, .date-picker:focused {
+    -fx-border-color: #2dd4bf;
+    -fx-background-color: #1e293b;
+    -fx-effect: dropshadow(gaussian, rgba(45,212,191,0.25), 4, 0, 0, 1);
+}
+
+/* Combo box popup */
+.combo-box-popup .list-view {
+    -fx-background-color: #1e293b;
+    -fx-border-color: #334155;
+}
+.combo-box-popup .list-cell {
+    -fx-text-fill: #cbd5e1;
+    -fx-background-color: #1e293b;
+}
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #0f172a;
+}
+
+/* Buttons */
+.btn-primary {
+    -fx-background-color: #2dd4bf;
+    -fx-text-fill: #0f172a;
+    -fx-effect: dropshadow(gaussian, rgba(45,212,191,0.35), 6, 0, 0, 2);
+}
+.btn-primary:hover  { -fx-background-color: #14b8a6; }
+.btn-primary:pressed { -fx-background-color: #0d9488; }
+
+.btn-outline {
+    -fx-text-fill: #2dd4bf;
+    -fx-border-color: #2dd4bf;
+}
+.btn-outline:hover { -fx-background-color: #134e4a; }
+
+/* Table */
+.data-table {
+    -fx-background-color: #1e293b;
+    -fx-border-color: #334155;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 6, 0, 0, 2);
+}
+
+.data-table .column-header {
+    -fx-background-color: #0f172a;
+    -fx-border-color: #334155;
+}
+
+.data-table .column-header .label {
+    -fx-text-fill: #64748b;
+}
+
+.data-table .table-row-cell {
+    -fx-background-color: #1e293b;
+    -fx-border-color: transparent transparent #0f172a transparent;
+}
+
+.data-table .table-row-cell:odd {
+    -fx-background-color: #162032;
+}
+
+.data-table .table-row-cell:selected {
+    -fx-background-color: #134e4a;
+}
+
+.data-table .table-row-cell:hover {
+    -fx-background-color: #1a3040;
+}
+
+.data-table .table-cell {
+    -fx-text-fill: #cbd5e1;
+}
+
+/* Stat Cards */
+.card-blue   { -fx-background-color: #1e3a5f; }
+.card-green  { -fx-background-color: #14532d; }
+.card-red    { -fx-background-color: #7f1d1d; }
+.card-purple { -fx-background-color: #3b0764; }
+.card-amber  { -fx-background-color: #78350f; }
+.card-teal   { -fx-background-color: #134e4a; }
+
+.card-label { -fx-text-fill: #94a3b8; }
+.card-value { -fx-text-fill: #f1f5f9; }
+
+/* Misc */
+.cost-preview  { -fx-text-fill: #2dd4bf; }
+.revenue-label { -fx-text-fill: #2dd4bf; }
+
+/* Scroll bars */
+.scroll-bar .thumb { -fx-background-color: #334155; }
+.scroll-bar .thumb:hover { -fx-background-color: #475569; }
+
+/* Alert / Dialog */
+.dialog-pane {
+    -fx-background-color: #1e293b;
+}
+.dialog-pane .header-panel {
+    -fx-background-color: #0f172a;
+}
+.dialog-pane .header-panel .label {
+    -fx-text-fill: #f1f5f9;
+}
+.dialog-pane .content.label {
+    -fx-text-fill: #cbd5e1;
+}
+.dialog-pane .button-bar .button {
+    -fx-background-color: #2dd4bf;
+    -fx-text-fill: #0f172a;
+}
+.dialog-pane .button-bar .button:hover {
+    -fx-background-color: #14b8a6;
+}

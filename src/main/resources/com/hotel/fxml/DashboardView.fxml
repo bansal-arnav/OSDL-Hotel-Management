@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.hotel.controller.DashboardController"
+      styleClass="view-root" spacing="24">
+    <padding><Insets top="32" right="32" bottom="32" left="32"/></padding>
+
+    <!-- Header -->
+    <VBox spacing="4">
+        <Label fx:id="lblWelcome" styleClass="page-title"/>
+        <Label fx:id="lblDate"    styleClass="page-subtitle"/>
+    </VBox>
+
+    <!-- Stats grid: 3 columns × 2 rows -->
+    <GridPane hgap="20" vgap="20">
+
+        <!-- Row 0 — Rooms -->
+        <VBox styleClass="stat-card,card-blue"  GridPane.columnIndex="0" GridPane.rowIndex="0">
+            <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+            <Label text="🏠  Total Rooms"     styleClass="card-label"/>
+            <Label fx:id="lblTotalRooms"       styleClass="card-value"/>
+        </VBox>
+        <VBox styleClass="stat-card,card-green" GridPane.columnIndex="1" GridPane.rowIndex="0">
+            <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+            <Label text="✅  Available Rooms" styleClass="card-label"/>
+            <Label fx:id="lblAvailableRooms"   styleClass="card-value"/>
+        </VBox>
+        <VBox styleClass="stat-card,card-red"   GridPane.columnIndex="2" GridPane.rowIndex="0">
+            <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+            <Label text="🔴  Occupied Rooms"  styleClass="card-label"/>
+            <Label fx:id="lblOccupiedRooms"    styleClass="card-value"/>
+        </VBox>
+
+        <!-- Row 1 — Customers & Bookings -->
+        <VBox styleClass="stat-card,card-purple" GridPane.columnIndex="0" GridPane.rowIndex="1">
+            <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+            <Label text="👥  Total Customers"   styleClass="card-label"/>
+            <Label fx:id="lblTotalCustomers"    styleClass="card-value"/>
+        </VBox>
+        <VBox styleClass="stat-card,card-amber"  GridPane.columnIndex="1" GridPane.rowIndex="1">
+            <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+            <Label text="📋  Active Bookings"   styleClass="card-label"/>
+            <Label fx:id="lblActiveBookings"    styleClass="card-value"/>
+        </VBox>
+        <VBox styleClass="stat-card,card-teal"   GridPane.columnIndex="2" GridPane.rowIndex="1">
+            <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+            <Label text="📊  Total Bookings"    styleClass="card-label"/>
+            <Label fx:id="lblTotalBookings"     styleClass="card-value"/>
+        </VBox>
+
+        <columnConstraints>
+            <ColumnConstraints hgrow="ALWAYS" percentWidth="33.3"/>
+            <ColumnConstraints hgrow="ALWAYS" percentWidth="33.3"/>
+            <ColumnConstraints hgrow="ALWAYS" percentWidth="33.3"/>
+        </columnConstraints>
+    </GridPane>
+
+    <Button text="🔄  Refresh Stats" onAction="#refreshStats" styleClass="btn-primary"/>
+</VBox>

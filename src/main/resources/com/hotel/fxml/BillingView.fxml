@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.hotel.controller.BillingController"
+      styleClass="view-root" spacing="20">
+    <padding><Insets top="28" right="28" bottom="28" left="28"/></padding>
+
+    <Label text="🧾  Billing &amp; Invoices" styleClass="page-title"/>
+
+    <!-- Toolbar -->
+    <HBox spacing="12" alignment="CENTER_LEFT">
+        <Button text="🔄 Refresh"         onAction="#handleRefresh"      styleClass="btn-outline"/>
+        <Button text="🖨  Print Receipt"   onAction="#handlePrintReceipt" styleClass="btn-primary"/>
+        <Button text="📤  Export to CSV"   onAction="#handleExportCsv"    styleClass="btn-outline"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Label fx:id="lblTotalRevenue" styleClass="revenue-label"/>
+    </HBox>
+    <Label fx:id="lblMessage" styleClass="msg-label"/>
+
+    <!-- Invoices Table -->
+    <TableView fx:id="invoicesTable" VBox.vgrow="ALWAYS" styleClass="data-table">
+        <columns>
+            <TableColumn fx:id="colId"       text="Inv #"       prefWidth="60"/>
+            <TableColumn fx:id="colCustomer" text="Customer"    prefWidth="160"/>
+            <TableColumn fx:id="colRoom"     text="Room"        prefWidth="80"/>
+            <TableColumn fx:id="colCheckIn"  text="Check-In"   prefWidth="110"/>
+            <TableColumn fx:id="colCheckOut" text="Check-Out"  prefWidth="110"/>
+            <TableColumn fx:id="colNights"   text="Nights"     prefWidth="70"/>
+            <TableColumn fx:id="colBase"     text="Base (₹)"   prefWidth="110"/>
+            <TableColumn fx:id="colGst"      text="GST (₹)"    prefWidth="100"/>
+            <TableColumn fx:id="colTotal"    text="Total (₹)"  prefWidth="110"/>
+            <TableColumn fx:id="colDate"     text="Date"       prefWidth="110"/>
+        </columns>
+        <placeholder><Label text="No invoices yet."/></placeholder>
+    </TableView>
+</VBox>
