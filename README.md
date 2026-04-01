@@ -1,4 +1,4 @@
-# 🏨 Grand Hotel Management System
+# Manipal Hotel Management System
 
 **Author: Arnav Bansal**
 
@@ -6,7 +6,7 @@ A full-featured Hotel Management desktop application built with **JavaFX 21**, *
 
 ---
 
-## ✅ Features
+## Features
 
 | Feature | Details |
 |---|---|
@@ -22,7 +22,7 @@ A full-featured Hotel Management desktop application built with **JavaFX 21**, *
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Requirements
 
@@ -46,7 +46,7 @@ java -jar target/hotel-management-1.0.0.jar
 
 ---
 
-## 🗂 Project Structure
+## Project Structure
 
 ```
 hotel-management/
@@ -92,7 +92,7 @@ hotel-management/
 
 ---
 
-## 🎨 UI Changes vs Original
+## UI Changes vs Original
 
 | What changed | Details |
 |---|---|
@@ -107,7 +107,7 @@ hotel-management/
 
 ---
 
-## 🗄 Database
+## Database
 
 `hotel_management.db` is created automatically on first run.
 Tables: `rooms`, `customers`, `bookings`, `invoices`
@@ -115,7 +115,7 @@ Tables: `rooms`, `customers`, `bookings`, `invoices`
 
 ---
 
-## 🧾 Billing
+## Billing
 
 - 18% GST on all invoices
 - Receipt saved as `Invoice_<id>_<customer>.txt` to home folder
